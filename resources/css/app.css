@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sidebar collapse behavior (persist after build) */
+.sidebar-collapsed { width: 5rem; }
+@media (min-width: 640px) {
+  .sidebar-collapsed { width: 5rem; }
+}
+/* Hide labels and section headers when collapsed */
+.sidebar-collapsed .nav-text { display: none; }
+.sidebar-collapsed .nav-section { display: none; }
+/* Make links appear as circular icon buttons when collapsed */
+.sidebar-collapsed .nav-link {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 9999px;
+  justify-content: center;
+}
